@@ -4,12 +4,7 @@ class Solution(object):
         :type n: int
         :rtype: int
         """
-        sumOdd, sumEven, x, remainder = 0, 0, 1, 1
-        while 0 < n:
-            sumOdd += x
-            sumEven += x + 1
-            x += 2
-            n -= 1
+        sumOdd, sumEven, x, remainder = n**2, n**2 + n, 1, 1
         
         if sumOdd < sumEven:
             while remainder > 0:
