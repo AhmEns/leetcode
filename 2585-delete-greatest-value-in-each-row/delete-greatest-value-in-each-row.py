@@ -12,11 +12,4 @@ class Solution(object):
         for i in grid:
             i.sort()
 
-        while RowLength > 0:
-            for i in grid:
-                biggestInEachRow.append(i[0])
-                i.remove(i[0])
-            return_val += max(biggestInEachRow)
-            RowLength -= 1
-
-        return return_val
+        return sum(map(max, zip(*grid)))
